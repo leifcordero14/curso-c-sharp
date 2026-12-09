@@ -37,7 +37,3 @@ Este repositorio está dedicado al aprendizaje de C# y reúne ejemplos práctico
    ```
  
 También puedes abrir el archivo `.slnx` de cada carpeta con Visual Studio.
- 
-## Licencia
- 
-Este proyecto usa la licencia MIT. Mira el archivo [LICENSE.txt](./LICENSE.txt).
