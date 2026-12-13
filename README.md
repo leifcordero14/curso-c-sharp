@@ -7,6 +7,7 @@ Este repositorio está dedicado al aprendizaje de C# y reúne ejemplos práctico
 | N.º | Carpeta | Tema | Qué se ve |
 |-----|---------|------|-----------|
 | 01 | [`01-variables`](./01-variables) | Variables | Tipos de datos básicos y reglas para nombrar variables |
+| 02 | [`02-atributos`](./02-atributos) | Atributos | Clases, atributos y modificadores |
  
 > Aquí se irán agregando los nuevos temas.
  
