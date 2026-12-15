@@ -47,5 +47,5 @@ Significado de modificadores de acceso de atributos:
 Significado de modificadores de atributos:
   1) static: El atributo se accede a través de la clase, no del objeto
 
-NOTA: Los demás modificadoress de atributos como abstract y sealed se explicarán más adelante.
+NOTA: Los demás modificadores de atributos como abstract y sealed se explicarán más adelante.
 */
